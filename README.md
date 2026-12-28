@@ -40,5 +40,8 @@ Todas las clases de un ramo (mantiene cada `date:`):
 scripts/build_pdfs.sh programacion/apuntes
 ```
 
+Cada ramo tiene su color en `scripts/colores/<carpeta-del-ramo>.tex`. Un ramo
+nuevo necesita su archivo de color o la compilación falla.
+
 `PANDOC_COMMAND` y `PDF_ENGINE` reemplazan los valores por defecto (`pandoc`,
 `xelatex`).

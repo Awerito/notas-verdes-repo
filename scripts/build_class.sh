@@ -32,9 +32,13 @@ sed -i -E "s/^date:.*/date: \"$today\"/" "$md_file"
 base_name="$(basename "$md_file")"
 output_name="${base_name%.md}.pdf"
 
+# Course color: first folder of the class path, relative to the repo root
+course="${class_dir#$ROOT_DIR/}"
+course="${course%%/*}"
+
 echo "Date -> $today"
 echo "Generating ${output_name}"
 (
   cd "$class_dir"
-  "$PANDOC_COMMAND" -t beamer --pdf-engine="$PDF_ENGINE" "$base_name" -o "$output_name"
+  "$PANDOC_COMMAND" -t beamer --pdf-engine="$PDF_ENGINE" -H "$ROOT_DIR/scripts/colores/$course.tex" "$base_name" -o "$output_name"
 )
