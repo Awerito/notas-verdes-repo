@@ -10,3 +10,6 @@
 [submodule "tecnologias-web/ejercicios"]
 	path = tecnologias-web/ejercicios
 	url = git@github.com:Awerito/twm-ejemplos.git
+[submodule "programacion/apuntes"]
+	path = programacion/apuntes
+	url = git@github.com:Awerito/programacion-apuntes.git
