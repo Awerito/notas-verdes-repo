@@ -13,3 +13,6 @@
 [submodule "programacion/apuntes"]
 	path = programacion/apuntes
 	url = git@github.com:Awerito/programacion-apuntes.git
+[submodule "estructuras-de-datos/apuntes"]
+	path = estructuras-de-datos/apuntes
+	url = git@github.com:Awerito/estructuras-de-datos-apuntes.git
